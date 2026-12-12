@@ -9,7 +9,7 @@ const isDocker = process.env.DOCKER_ENV === 'true';
 export default defineConfig({
   plugins: [pluginReact({ reactCompiler: true }), pluginTailwindcss(), pluginTypeCheck()],
   html: {
-    template: './index.html',
+    template: './src/index.html',
   },
   output: {
     polyfill: 'usage',
