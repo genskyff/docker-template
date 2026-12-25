@@ -14,7 +14,8 @@ docker compose up -d
 
 ## Without Docker
 
-Install Rust, Node.js and pnpm as described in [front/README.md](front/README.md).
+Install Rust, and Node.js and pnpm as described in [front/README.md](front/README.md).
+On Linux, the server build also needs [mold](https://github.com/rui314/mold).
 Then start only the database in Docker:
 
 ```shell
